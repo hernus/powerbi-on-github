@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Power BI (optional: uncomment if you don't want to track .pbix)
+# *.pbix
